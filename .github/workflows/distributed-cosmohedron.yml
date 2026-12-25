@@ -1,0 +1,31 @@
+name: Distributed Cosmohedron walk
+
+# Walks every dissection of every polygon up to `size` vertices on 18 standard
+# runners of this public repository. The engine isolates this code (no network,
+# no token), recomputes a sample and signs the report. See docs/distributed.md.
+on:
+  workflow_dispatch:
+    inputs:
+      size:
+        description: Largest polygon (5-20 vertices)
+        type: number
+        default: 20
+  push:
+    paths: ['research/jobs/**', '.github/workflows/distributed-cosmohedron.yml']
+
+permissions: {}
+
+jobs:
+  walk:
+    if: github.event.repository.private == false
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    uses: gentaron/project-ant/.github/workflows/fabric.yml@0910f4d1594b72e6c60ec299d218d2f3a2877248
+    with:
+      job: research/jobs/cosmohedron_walk.py
+      size: ${{ inputs.size || 20 }}
+      shards: 18
+      minutes: 30
+      engine_ref: 0910f4d1594b72e6c60ec299d218d2f3a2877248

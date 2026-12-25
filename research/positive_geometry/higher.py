@@ -24,6 +24,7 @@ from functools import lru_cache
 from .cosmohedron import REFERENCE_VECTORS
 
 MAX_VERTICES = 12  # dimension 9; ``walk`` visits 518,859 dissections at n = 12
+TRANSFER_MAX = 20  # ``transfer`` is cheap; research/jobs/cosmohedron_walk.py walks this far on many machines
 Poly = tuple[int, ...]  # coefficients in t, index = codimension
 
 
@@ -137,7 +138,7 @@ def _proper(vertices: int) -> Poly:
 
 @lru_cache(maxsize=None)
 def transfer_vector(vertices: int) -> Poly:
-    validate_higher(vertices)
+    validate_higher(vertices, TRANSFER_MAX)
     return _add((1,), _shift(_proper(vertices)))
 
 
