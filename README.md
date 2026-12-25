@@ -63,6 +63,9 @@ python -m research coordinates --output research/results/cosmohedron-5-coordinat
 | 11 | 8 | 14,065,744 | 103,048 |
 | 12 | 9 | 210,682,080 | 518,858 |
 
+13〜20頂点（10〜17次元）は、全分割を歩く方法を18台に分けて数え、もう一方の方法と一致することを確かめた。
+数値と限界は [分散計算](docs/distributed.md)。
+
 ## 数学・基礎物理の文献索引
 
 `docs/radar/digest.json`は QAIZ 連携用の小さな出力です。上位30件・整数のみ・`items_sha256` 付きで、QAIZ は固定URLから取得してハッシュを再計算し、一致したものだけを統合観測に表示します（株式スコアには入れません）。

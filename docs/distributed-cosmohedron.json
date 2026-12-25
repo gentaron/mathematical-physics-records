@@ -1,0 +1,352 @@
+{
+ "schema": "relay.fabric/1",
+ "job": "cosmohedron_walk.py",
+ "size": 20,
+ "digest": "2732bb00b7fa5645a76c08aed725efbef5255c97a3ee5238407b996fac337fa1",
+ "ok": true,
+ "answer": {
+  "ok": true,
+  "rows": [
+   {
+    "polygon_vertices": 3,
+    "polytope_dimension": 0,
+    "codimension_vector": [
+     1
+    ],
+    "dissections": 0,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 4,
+    "polytope_dimension": 1,
+    "codimension_vector": [
+     1,
+     2
+    ],
+    "dissections": 2,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 5,
+    "polytope_dimension": 2,
+    "codimension_vector": [
+     1,
+     10,
+     10
+    ],
+    "dissections": 10,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 6,
+    "polytope_dimension": 3,
+    "codimension_vector": [
+     1,
+     44,
+     114,
+     72
+    ],
+    "dissections": 44,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 7,
+    "polytope_dimension": 4,
+    "codimension_vector": [
+     1,
+     196,
+     952,
+     1400,
+     644
+    ],
+    "dissections": 196,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 8,
+    "polytope_dimension": 5,
+    "codimension_vector": [
+     1,
+     902,
+     7116,
+     18040,
+     18528,
+     6704
+    ],
+    "dissections": 902,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 9,
+    "polytope_dimension": 6,
+    "codimension_vector": [
+     1,
+     4278,
+     50550,
+     194616,
+     332664,
+     262728,
+     78408
+    ],
+    "dissections": 4278,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 10,
+    "polytope_dimension": 7,
+    "codimension_vector": [
+     1,
+     20792,
+     349670,
+     1904800,
+     4795520,
+     6178920,
+     3967800,
+     1008480
+    ],
+    "dissections": 20792,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 11,
+    "polytope_dimension": 8,
+    "codimension_vector": [
+     1,
+     103048,
+     2383172,
+     17558464,
+     60841924,
+     113395656,
+     117265632,
+     63499304,
+     14065744
+    ],
+    "dissections": 103048,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 12,
+    "polytope_dimension": 9,
+    "codimension_vector": [
+     1,
+     518858,
+     16106272,
+     155578056,
+     710633608,
+     1792650712,
+     2649477408,
+     2289330592,
+     1072543008,
+     210682080
+    ],
+    "dissections": 518858,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 13,
+    "polytope_dimension": 10,
+    "codimension_vector": [
+     1,
+     2646722,
+     108350138,
+     1341487784,
+     7839601120,
+     25659583040,
+     50750999416,
+     62134224360,
+     46132613072,
+     19058816400,
+     3365194560
+    ],
+    "dissections": 2646722,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 14,
+    "polytope_dimension": 11,
+    "codimension_vector": [
+     1,
+     13648868,
+     727281618,
+     11346827800,
+     83007572928,
+     342362083168,
+     869119732936,
+     1412277512576,
+     1476046911696,
+     961261947408,
+     355379626560,
+     57019105920
+    ],
+    "dissections": 13648868,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 15,
+    "polytope_dimension": 12,
+    "codimension_vector": [
+     1,
+     71039372,
+     4878698496,
+     94664239880,
+     852663824980,
+     4337844539760,
+     13731953840096,
+     28413644673680,
+     39168417952560,
+     35723682771360,
+     20730120003120,
+     6938789421600,
+     1020662366400
+    ],
+    "dissections": 71039372,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 16,
+    "polytope_dimension": 13,
+    "codimension_vector": [
+     1,
+     372693518,
+     32741824084,
+     782004572792,
+     8561379925424,
+     52857206003904,
+     204293903698048,
+     523078494918144,
+     912616240856192,
+     1092407269514304,
+     884121319752064,
+     462871252429568,
+     141609649754624,
+     19238635678208
+    ],
+    "dissections": 372693518,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 17,
+    "polytope_dimension": 14,
+    "codimension_vector": [
+     1,
+     1968801518,
+     220000791646,
+     6414761284088,
+     84487598709064,
+     625005608683096,
+     2902286798987880,
+     9004656247255216,
+     19325264863692928,
+     29136396825223936,
+     30824095807775648,
+     22430261811435520,
+     10701662187851008,
+     3016105439681088,
+     380825404556288
+    ],
+    "dissections": 1968801518,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 18,
+    "polytope_dimension": 15,
+    "codimension_vector": [
+     1,
+     10463578352,
+     1480792461918,
+     52363015658544,
+     822815494204992,
+     7219235237419224,
+     39770977741465944,
+     147152943987863616,
+     380458871014998336,
+     702259424303204064,
+     932080983881588448,
+     883632248257854144,
+     584293788723996288,
+     256163266714775232,
+     66949076139181056,
+     7898501807543808
+    ],
+    "dissections": 10463578352,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 19,
+    "polytope_dimension": 16,
+    "codimension_vector": [
+     1,
+     55909013008,
+     9987772010748,
+     426034955087152,
+     7932842938617860,
+     81865738710060952,
+     529647391174901792,
+     2307858357454712984,
+     7074891806759551536,
+     15658927126214995360,
+     25346168554798585984,
+     30047155361329452448,
+     25811117397378158976,
+     15644506681281132768,
+     6346483983589340096,
+     1546816825430307456,
+     171304216873595136
+    ],
+    "dissections": 55909013008,
+    "euler_characteristic": 1,
+    "ok": true
+   },
+   {
+    "polygon_vertices": 20,
+    "polytope_dimension": 17,
+    "codimension_vector": [
+     1,
+     300159426962,
+     67523060233096,
+     3459259188714504,
+     75897010593509080,
+     914947594913549320,
+     6894163178254449408,
+     35021115946083888160,
+     125711679790996652320,
+     328383774812793599040,
+     634919427857271228800,
+     914942650952889239040,
+     980070695980280878720,
+     769836894469624800640,
+     430831480675297648000,
+     162677477549690931840,
+     37155098236976780800,
+     3878189367387230720
+    ],
+    "dissections": 300159426962,
+    "euler_characteristic": 1,
+    "ok": true
+   }
+  ]
+ },
+ "units": 21403,
+ "shards": 18,
+ "audited": 8,
+ "cpus": 72,
+ "cpu_seconds": 5564.4,
+ "wall_seconds": 132.6,
+ "speedup": 42.0
+}
